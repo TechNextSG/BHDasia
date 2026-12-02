@@ -511,7 +511,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </section>
 
 <script>
-/* HERO VARIANTS (8 Nov 2026): a different hero on every refresh (never the same twice in a row); ?hero=0-3 forces one.
+/* HERO VARIANTS (8 Nov 2026): a different hero on every refresh (never the same twice in a row); ?hero=0-2 forces one.
    Runs right after the hero markup so the chosen variant is in place before first paint. */
 (function () {
   var s = document.querySelector('.tn-hero-isa'); if (!s) return;
@@ -533,12 +533,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       h: [['Coaching that changes', 0], ['how leaders lead.', 1]],
       sub: 'One-on-one executive coaching with a certified leadership coach since 2012: 1,800+ coaching hours across 9 countries.',
       pri: ['Find your coach', '#book'], sec: ['See coaching packages', 'services#packages'],
-      img: ['/isa-hero-b.webp?v=4', '/isa-hero-b-640.webp?v=4', 694, 1100], chips: [[TICK, '1,800+ coaching hours'], [TICK, 'Certified leadership coach since 2012']] },
-    { badge: 'Global TRE&trade; Provider Certification &middot; Singapore 2027',
-      h: [['Become a Certified', 0], ['TRE&trade; Provider.', 1]],
-      sub: 'Train with Isabelle, a Global TRE&trade; Certifying Trainer. The 2027 Singapore cohort runs in three modules, April to October.',
-      pri: ['Ask about the 2027 cohort', '#book'], sec: ['See the programme', 'event-certification-2027'],
-      img: ['/isa-hero-c.webp?v=4', '/isa-hero-c-640.webp?v=4', 900, 900], chips: [[STAR, 'Global TRE&trade; Certifying Trainer'], [TICK, 'Singapore cohort &middot; 2027']] }
+      img: ['/isa-hero-b.webp?v=4', '/isa-hero-b-640.webp?v=4', 694, 1100], chips: [[TICK, '1,800+ coaching hours'], [TICK, 'Certified leadership coach since 2012']] }
   ];
   var last = -1, i;
   try { last = parseInt(localStorage.getItem('bhdHeroV'), 10); } catch (e) {}
@@ -682,8 +677,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="countdown-inner">
         <div class="countdown-text">
           <span class="section-label">Next Upcoming Event</span>
-          <h3 class="countdown-title">The Body in the Room &middot; Aun Ali</h3>
-          <p class="countdown-meta"><svg class="cd-cal-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2.5" width="14" height="12" rx="1.5"/><line x1="1" y1="6.5" x2="15" y2="6.5"/><line x1="5" y1="1" x2="5" y2="4"/><line x1="11" y1="1" x2="11" y2="4"/></svg><span id="countdown-meta-text" class="cd-meta-text">Wednesday, 25 November 2026 &middot; 7&ndash;9PM SGT &middot; Live Online &middot; S$88</span></p>
+          <h3 class="countdown-title">Breath as a medicine &middot; Ania Zieli&#324;ska</h3>
+          <p class="countdown-meta"><svg class="cd-cal-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="2.5" width="14" height="12" rx="1.5"/><line x1="1" y1="6.5" x2="15" y2="6.5"/><line x1="5" y1="1" x2="5" y2="4"/><line x1="11" y1="1" x2="11" y2="4"/></svg><span id="countdown-meta-text" class="cd-meta-text">Tuesday, 15 December 2026 &middot; 7&ndash;9PM SGT &middot; Live Online &middot; S$88</span></p>
         </div>
         <div class="countdown-timer" id="event-countdown">
           <div class="c-unit"><span class="c-n" id="c-days">--</span><span class="c-l">Days</span></div>
@@ -711,7 +706,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             26&ndash;27 September 2026 &nbsp;&middot;&nbsp; In-Person &middot; Singapore
           </div>
           <h3>TRE&trade; Provider Certification &mdash; Module 2</h3>
-          <p>The certification journey continues &mdash; Module 2 of the Global TRE&trade; Provider Certification with Isabelle Claus Teixeira, Global TRE&trade; Certifying Trainer. The 2026 intake is now closed — the next cohort runs in 2027.</p>
+          <p>The certification journey continues &mdash; Module 2 of the Global TRE&trade; Provider Certification with Isabelle Claus Teixeira, Global TRE&trade; Certifying Trainer. The 2026 intake is now closed.</p>
           <div class="hec-footer">
             <span class="hec-meta">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -875,7 +870,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div></div>
 </footer>
 </div>
-<script src="shared.js?v=43"></script>
+<script src="shared.js?v=44"></script>
 <script src="gdpr-consent.js?v=4"></script>
 <script src="/hero-art.js?v=11" defer></script>
 <script>(function(){var h=document.getElementById("main-header");if(!h)return;h.classList.remove("hdr-solid");h.classList.add("hdr-onlight");})();</script>
