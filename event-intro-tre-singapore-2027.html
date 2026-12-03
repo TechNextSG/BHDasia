@@ -345,5 +345,56 @@ Object.defineProperty(REG,'source',{get:function(){var v=SEL();return 'BHDasia E
 bhdRegGate(REG);
 })();
 </script>
+<style data-temp-calendly="simba-3dec2026">
+.sc-cal-hide{display:none !important}
+.sc-cal-panel{margin:1rem 0 .5rem;display:flex;flex-direction:column;gap:.75rem}
+.sc-cal-panel p{margin:0;font-size:.95rem;line-height:1.5}
+.sc-cal-panel a.sc-cal-btn{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;text-align:center;text-decoration:none}
+</style><script data-temp-calendly="simba-3dec2026">
+(function(){
+  var U = 'https://calendly.com/bhdasia/registration-shaking-to-shaping-for-coaches-sg-f2f';
+  var WORD = /regist|reserve|choose a session|book your|enrol|enquire/i;
+  function setLink(a){
+    a.setAttribute('href', U); a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener');
+    a.removeAttribute('onclick'); a.setAttribute('data-cta', 'calendly-register');
+  }
+  function panel(btnClass){
+    var d = document.createElement('div'); d.className = 'sc-cal-panel';
+    var p = document.createElement('p');
+    p.textContent = 'Registration is open on Calendly. Pick your date there and Isabelle will confirm your place.';
+    var a = document.createElement('a'); a.className = (btnClass || 'btn btn-primary') + ' sc-cal-btn';
+    a.textContent = 'Register on Calendly →'; setLink(a);
+    d.appendChild(p); d.appendChild(a); return d;
+  }
+  function run(){
+    var forms = document.querySelectorAll('#register form, #reserve form, form.evt-reg-form, form.evtl-form, form.reg-form');
+    for (var i = 0; i !== forms.length; i++){
+      var f = forms[i];
+      if (f.closest('header, footer, nav, [id*="chat"], [class*="chat"], [class*="newsletter"], [id*="newsletter"]')) continue;
+      var box = f.closest('.evt-reg-card, .evtl-form-card, .ce-box, #register, #reserve') || f.parentNode;
+      if (box.getAttribute('data-sc-cal')) continue;
+      box.setAttribute('data-sc-cal', '1');
+      var hide = box.querySelectorAll('form, .reg-step2, [id^="reg-step2"], .fine, .evt-reg-note, .reg-code, .ce-tiers');
+      for (var j = 0; j !== hide.length; j++) hide[j].classList.add('sc-cal-hide');
+      var cls = document.querySelector('.et_pb_button') ? 'et_pb_button' : (document.querySelector('.btn-primary') ? 'btn btn-primary' : 'btn');
+      f.parentNode.insertBefore(panel(cls), f);
+    }
+    var as = document.querySelectorAll('a[href]');
+    for (var k = 0; k !== as.length; k++){
+      var a = as[k], h = a.getAttribute('href') || '', t = (a.textContent || '').trim();
+      if (a.classList.contains('sc-cal-btn')) continue;
+      if (a.closest('header, nav, footer')) continue;
+      var samePage = h.indexOf('#register') !== -1 || h.indexOf('#reserve') !== -1 || h.indexOf('#reg') === 0;
+      var simbaPage = /event-shaking-to-shaping-singapore|event-intro-tre-singapore-2027|certification-2027|event-2027-module/.test(h);
+      if ((samePage || simbaPage) && WORD.test(t)){
+        setLink(a);
+        if (/S\$|Option|Package/.test(t) || /continue/i.test(t)) a.textContent = 'Register on Calendly →';
+      }
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+  window.addEventListener('load', function(){ setTimeout(run, 600); });
+})();
+</script>
 </body>
 </html>
