@@ -1,4 +1,4 @@
-window.__bhd960=["card-art-of-conscious-rest.webp", "card-body-in-the-room.webp", "card-breath-as-medicine.webp", "card-bucharest-module1.webp", "card-certification-2027.webp", "card-event-lisbon-module1.webp", "card-feminine-masculine.webp", "card-internal-alchemy.webp", "card-nervous-system.webp", "card-shaking-online.webp", "card-shaking-to-shaping-sep3.webp", "card-shaking-to-shaping.webp", "card-transform-practice.webp", "event-art-of-conscious-rest.webp", "event-body-in-the-room.webp", "event-bucharest-module1.webp", "event-cert-2027-foundational.webp", "event-cert-2027-growth.webp", "event-cert-2027-refresher.webp", "event-cert-2027.webp", "event-feminine-masculine.webp", "event-internal-alchemy.webp", "event-intro-tre-singapore-2027.webp", "event-lisbon-certification.webp", "event-lisbon-module1.webp", "event-module1.webp", "event-module2.webp", "event-shaking-oct8.webp", "event-shaking-shaping.webp", "event-shaking-to-shaping-singapore.webp", "event-tre-scotland-online.webp"];
+window.__bhd960=["card-art-of-conscious-rest.webp", "card-body-in-the-room.webp", "card-breath-as-medicine.webp", "card-bucharest-module1.webp", "card-certification-2027.webp", "card-event-lisbon-module1.webp", "card-feminine-masculine.webp", "card-internal-alchemy.webp", "card-nervous-system.webp", "card-shaking-online.webp", "card-shaking-to-shaping-sep3.webp", "card-shaking-to-shaping.webp", "card-transform-practice.webp", "event-art-of-conscious-rest.webp", "event-body-in-the-room.webp", "event-bucharest-module1.webp", "event-cert-2027-foundational.webp", "event-cert-2027-growth.webp", "event-cert-2027-refresher.webp", "event-cert-2027.webp", "event-feminine-masculine.webp", "event-internal-alchemy.webp", "event-intro-tre-singapore-2027.webp", "event-lisbon-certification.webp", "event-lisbon-module1.webp", "event-module1.webp", "event-module2.webp", "event-shaking-oct8.webp", "event-shaking-shaping.webp", "event-shaking-to-shaping-singapore.webp?v=20261204p", "event-tre-scotland-online.webp"];
 /* calm mode (owner 8 Nov 2026: smoother, no glow/tilt/spotlight/auto-advance; only the home hero animates) */
 window.BHD_CALM = true;
 
@@ -584,7 +584,7 @@ window.BHD_CALM = true;
      cdTitle:'Shaking to Shaping &middot; TRE&trade; for Coaches &middot; Singapore',
      cdMeta:'Wednesday, 24 February 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; ICF members S$99',
      link:'event-shaking-to-shaping-singapore#register',linkText:'Register Now',
-     card:{img:'event-shaking-to-shaping-singapore.webp?v=20261203c',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
+     card:{img:'event-shaking-to-shaping-singapore.webp?v=20261204p',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
        tag:'In Person &middot; 3 ICF CCEs',date:'24 Feb, 30 Jun &amp; 2 Nov 2027 &nbsp;&middot;&nbsp; 7&ndash;10PM &middot; In Person',
        title:'Shaking to Shaping &mdash; TRE&trade; for Coaches',
        desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. Choose one of three dates. ICF members S$99.',
@@ -656,7 +656,7 @@ window.BHD_CALM = true;
      cdTitle:'Shaking to Shaping &middot; TRE&trade; for Coaches &middot; Singapore',
      cdMeta:'Wednesday, 30 June 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; ICF members S$99',
      link:'event-shaking-to-shaping-singapore#register',linkText:'Register Now',
-     card:{img:'event-shaking-to-shaping-singapore.webp?v=20261203c',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
+     card:{img:'event-shaking-to-shaping-singapore.webp?v=20261204p',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
        tag:'In Person &middot; 3 ICF CCEs',date:'30 Jun &amp; 2 Nov 2027 &nbsp;&middot;&nbsp; 7&ndash;10PM &middot; In Person',
        title:'Shaking to Shaping &mdash; TRE&trade; for Coaches',
        desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. Choose 30 June or 2 November 2027. ICF members S$99.',
@@ -674,7 +674,7 @@ window.BHD_CALM = true;
      cdTitle:'Shaking to Shaping &middot; TRE&trade; for Coaches &middot; Singapore',
      cdMeta:'Tuesday, 2 November 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; ICF members S$99',
      link:'event-shaking-to-shaping-singapore#register',linkText:'Register Now',
-     card:{img:'event-shaking-to-shaping-singapore.webp?v=20261203c',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
+     card:{img:'event-shaking-to-shaping-singapore.webp?v=20261204p',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
        tag:'In Person &middot; 3 ICF CCEs',date:'2 November 2027 &nbsp;&middot;&nbsp; 7&ndash;10PM &middot; In Person',
        title:'Shaking to Shaping &mdash; TRE&trade; for Coaches',
        desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. ICF members S$99.',
