@@ -345,10 +345,11 @@ bhdRegGate(REG);
 .sc-cal-panel a.sc-cal-btn{display:flex;align-items:center;justify-content:center;width:100%;box-sizing:border-box;min-height:48px;text-align:center;text-decoration:none}
 </style><script data-temp-calendly="simba-3dec2026">
 (function(){
-  var U = 'https://calendly.com/bhdasia/registration-shaking-to-shaping-for-coaches-sg-f2f';
+  var S2S = 'https://calendly.com/bhdasia/registration-shaking-to-shaping-for-coaches-sg-f2f', UI = 'https://calendly.com/bhdasia/registration-intro-to-tre-sg';
+  var U = /intro-tre-singapore-2027/.test(location.pathname) ? UI : S2S;
   var WORD = /regist|reserve|choose a session|book your|enrol|enquire/i;
-  function setLink(a){
-    a.setAttribute('href', U); a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener');
+  function setLink(a, url){
+    a.setAttribute('href', url || U); a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener');
     a.removeAttribute('onclick'); a.setAttribute('data-cta', 'calendly-register');
   }
   function panel(btnClass){
@@ -380,7 +381,7 @@ bhdRegGate(REG);
       var samePage = h.indexOf('#register') !== -1 || h.indexOf('#reserve') !== -1 || h.indexOf('#reg') === 0;
       var simbaPage = /event-shaking-to-shaping-singapore|event-intro-tre-singapore-2027|certification-2027|event-2027-module/.test(h);
       if ((samePage || simbaPage) && WORD.test(t)){
-        setLink(a);
+        setLink(a, /intro-tre-singapore-2027/.test(h) ? UI : (samePage ? U : S2S));
         if (/S\$|Option|Package/.test(t) || /continue/i.test(t)) a.textContent = 'Register on Calendly →';
       }
     }
