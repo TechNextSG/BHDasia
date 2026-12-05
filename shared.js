@@ -1,4 +1,4 @@
-window.__bhd960=["card-art-of-conscious-rest.webp", "card-body-in-the-room.webp", "card-breath-as-medicine.webp", "card-bucharest-module1.webp", "card-certification-2027.webp", "card-event-lisbon-module1.webp", "card-feminine-masculine.webp", "card-internal-alchemy.webp", "card-nervous-system.webp", "card-shaking-online.webp", "card-shaking-to-shaping-sep3.webp", "card-shaking-to-shaping.webp", "card-transform-practice.webp", "event-art-of-conscious-rest.webp", "event-body-in-the-room.webp", "event-bucharest-module1.webp", "event-cert-2027-foundational.webp", "event-cert-2027-growth.webp", "event-cert-2027-refresher.webp", "event-cert-2027.webp", "event-feminine-masculine.webp", "event-internal-alchemy.webp", "event-intro-tre-singapore-2027.webp?v=20261204i", "event-lisbon-certification.webp", "event-lisbon-module1.webp", "event-module1.webp", "event-module2.webp", "event-shaking-oct8.webp", "event-shaking-shaping.webp", "event-shaking-to-shaping-singapore.webp?v=20261205s", "event-tre-scotland-online.webp"];
+window.__bhd960=["card-art-of-conscious-rest.webp", "card-body-in-the-room.webp", "card-breath-as-medicine.webp", "card-bucharest-module1.webp", "card-certification-2027.webp", "card-event-lisbon-module1.webp", "card-feminine-masculine.webp", "card-internal-alchemy.webp", "card-nervous-system.webp", "card-shaking-online.webp", "card-shaking-to-shaping-sep3.webp", "card-shaking-to-shaping.webp", "card-transform-practice.webp", "event-art-of-conscious-rest.webp", "event-body-in-the-room.webp", "event-bucharest-module1.webp", "event-cert-2027-foundational.webp", "event-cert-2027-growth.webp", "event-cert-2027-refresher.webp", "event-cert-2027.webp", "event-feminine-masculine.webp", "event-internal-alchemy.webp", "event-intro-tre-singapore-2027.webp?v=20261204i", "event-intro-internal-alchemy-singapore-2027.webp", "event-lisbon-certification.webp", "event-lisbon-module1.webp", "event-module1.webp", "event-module2.webp", "event-shaking-oct8.webp", "event-shaking-shaping.webp", "event-shaking-to-shaping-singapore.webp?v=20261205s", "event-tre-scotland-online.webp"];
 /* calm mode (owner 8 Nov 2026: smoother, no glow/tilt/spotlight/auto-advance; only the home hero animates) */
 window.BHD_CALM = true;
 
@@ -192,6 +192,11 @@ window.BHD_CALM = true;
       re:/(lisbon|lisboa|portugal)/,
       a:"<strong>TRE™ in Lisboa, Portugal (2027)</strong>, led by Isabelle Claus Teixeira: ICF-accredited <strong>Module 1</strong> on 28–30 May 2027 (the 21 ICF CCEUs need the additional 4-hour Self-Care & Presence for Coaches session on 30 May, 14:00–18:00), from €739 early bird until 31 March 2027, then €799. The full <strong>TRE™ Certification — Lisboa 2027</strong> (Module 1 28–30 May, Module 2 1–4 June, Module 3 22–24 October): €2,949 early bird paid in full until 31 March 2027, regular €3,499, or 3 instalments. Only 25 places.",
       btns:[{t:'Module 1 Lisbon',u:'event-tre-module1-lisbon'},{t:'Full Certification',u:'event-tre-certification-lisbon'}]
+    },
+    {
+      re:/(internal alchemy|alchemy)/,
+      a:"<strong>Introduction to Internal Alchemy</strong> is an evening workshop in Singapore led by its creator, Simba Stenqvist, with Isabelle Claus Teixeira. Internal Alchemy draws breathwork, fascial release, grounding and tremor work together to support the nervous system where tension is held. One date: Thursday 25 February 2027, 7–9PM Singapore time, at Untangled Minds, 37 Lorong 23 Geylang, #02-05, Yu Li Industrial Building, Singapore 388371. Normal price S$88, or S$66 with discount code UM.",
+      btns:[{t:'Event Details',u:'event-intro-internal-alchemy-singapore-2027'},{t:'Register',u:'https://calendly.com/bhdasia/registration-intro-to-tre-sg'}]
     },
     {
       re:/(intro(duction)? (to )?tre|tre thailand)/,
@@ -579,6 +584,15 @@ window.BHD_CALM = true;
        tag:'In Person &middot; Singapore',date:'Tue 23 Feb 2027 &nbsp;&middot;&nbsp; 7&ndash;9PM &middot; In Person',
        title:'Introduction to TRE&trade;',
        desc:'A 2-hour in-person workshop for the general public in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. At Untangled Minds, Geylang. S$88 (S$66 with code UM).',
+       venue:'Untangled Minds, Singapore',url:'https://calendly.com/bhdasia/registration-intro-to-tre-sg',cta:'Register'}},
+    {id:'intro-internal-alchemy-singapore-2027-feb',page:'event-intro-internal-alchemy-singapore-2027',start:'2027-02-25T19:00:00+08:00',end:'2027-02-25T21:00:00+08:00',soldOut:false,
+     cdTitle:'Introduction to Internal Alchemy &middot; In Person &middot; Singapore',
+     cdMeta:'Thursday, 25 February 2027 &middot; 7&ndash;9PM SGT &middot; In Person &middot; S$88',
+     link:'https://calendly.com/bhdasia/registration-intro-to-tre-sg',linkText:'Register Now',
+     card:{img:'event-intro-internal-alchemy-singapore-2027.webp?v=20261205a',alt:'Introduction to Internal Alchemy — in person in Singapore, 2027, with Simba Stenqvist and Isabelle Claus Teixeira',
+       tag:'In Person &middot; Singapore',date:'Thu 25 Feb 2027 &nbsp;&middot;&nbsp; 7&ndash;9PM &middot; In Person',
+       title:'Introduction to Internal Alchemy',
+       desc:'An evening introduction to Internal Alchemy in Singapore, led by its creator Simba Stenqvist with Isabelle Claus Teixeira. At Untangled Minds, Geylang. S$88 (S$66 with code UM).',
        venue:'Untangled Minds, Singapore',url:'https://calendly.com/bhdasia/registration-intro-to-tre-sg',cta:'Register'}},
     {id:'shaking-to-shaping-singapore-2027-feb',page:'event-shaking-to-shaping-singapore',start:'2027-02-24T19:00:00+08:00',end:'2027-02-24T22:00:00+08:00',soldOut:false,
      cdTitle:'Shaking to Shaping &middot; TRE&trade; for Coaches &middot; Singapore',
