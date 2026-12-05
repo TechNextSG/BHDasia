@@ -185,7 +185,7 @@ window.BHD_CALM = true;
     },
     {
       re:/(shaking|shaping|tre for coaches)/,
-      a:"<strong>Shaking to Shaping — TRE™ for Coaches</strong> is an ICF-accredited 3-hour in-person workshop in Singapore, in collaboration with Simba Stenqvist, led by Global TRE™ Certifying Trainers Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs (1.5 Resource Development + 1.5 Core Competencies). Three dates, same workshop: Wednesday 24 February, Wednesday 30 June or Tuesday 2 November 2027, 7–10PM Singapore time. S$149 per session; S$99 for ICF members (code ICF) or Balanced Living (code BL). TRE™ personal sessions are not included and can be added at S$180 each.",
+      a:"<strong>Shaking to Shaping — TRE™ for Coaches</strong> is an ICF-accredited 3-hour in-person workshop in Singapore, in collaboration with Simba Stenqvist, led by Global TRE™ Certifying Trainers Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs (1.5 Resource Development + 1.5 Core Competencies). Three dates, same workshop: Wednesday 24 February, Wednesday 30 June or Tuesday 2 November 2027, 7–10PM Singapore time. S$149 per session; S$99 for Discounted price (with a discount code). TRE™ personal sessions are not included and can be added at S$180 each.",
       btns:[{t:'Event Details',u:'event-shaking-to-shaping-singapore'},{t:'Register',u:'event-shaking-to-shaping-singapore#register'}]
     },
     {
@@ -195,12 +195,12 @@ window.BHD_CALM = true;
     },
     {
       re:/(internal alchemy|alchemy)/,
-      a:"<strong>Introduction to Internal Alchemy</strong> is an evening workshop in Singapore led by its creator, Simba Stenqvist, with Isabelle Claus Teixeira. Internal Alchemy draws breathwork, fascial release, grounding and tremor work together to support the nervous system where tension is held. One date: Thursday 25 February 2027, 7–9PM Singapore time, at Untangled Minds, 37 Lorong 23 Geylang, #02-05, Yu Li Industrial Building, Singapore 388371. Normal price S$88, or S$66 with discount code UM.",
+      a:"<strong>Introduction to Internal Alchemy</strong> is an evening workshop in Singapore led by its creator, Simba Stenqvist, with Isabelle Claus Teixeira. Internal Alchemy draws breathwork, fascial release, grounding and tremor work together to support the nervous system where tension is held. One date: Thursday 25 February 2027, 7–9PM Singapore time, at Untangled Minds, 37 Lorong 23 Geylang, #02-05, Yu Li Industrial Building, Singapore 388371. Normal price S$88, or S$66 with a discount code.",
       btns:[{t:'Event Details',u:'event-intro-internal-alchemy-singapore-2027'},{t:'Register',u:'https://calendly.com/bhdasia/registration-intro-to-tre-sg'}]
     },
     {
       re:/(intro(duction)? (to )?tre|tre thailand)/,
-      a:"<strong>Introduction to TRE™</strong> is a 2-hour in-person workshop for the general public in Singapore, in collaboration with TRE Thailand and Simba Stenqvist, led by Global TRE™ Certifying Trainers Isabelle Claus Teixeira and Simba Stenqvist. One date: Tuesday 23 February 2027, 7–9PM Singapore time, at Untangled Minds, 37 Lorong 23 Geylang, #02-05, Yu Li Industrial Building, Singapore 388371. Normal price S$88, or S$66 with discount code UM. TRE™ personal sessions are not included and can be added at S$180 each.",
+      a:"<strong>Introduction to TRE™</strong> is a 2-hour in-person workshop for the general public in Singapore, in collaboration with TRE Thailand and Simba Stenqvist, led by Global TRE™ Certifying Trainers Isabelle Claus Teixeira and Simba Stenqvist. One date: Tuesday 23 February 2027, 7–9PM Singapore time, at Untangled Minds, 37 Lorong 23 Geylang, #02-05, Yu Li Industrial Building, Singapore 388371. Normal price S$88, or S$66 with a discount code. TRE™ personal sessions are not included and can be added at S$180 each.",
       btns:[{t:'Event Details',u:'event-intro-tre-singapore-2027'},{t:'Register',u:'https://calendly.com/bhdasia/registration-intro-to-tre-sg'}]
     },
 
@@ -583,7 +583,7 @@ window.BHD_CALM = true;
      card:{img:'event-intro-tre-singapore-2027.webp?v=20261204i',alt:'Introduction to TRE&trade; &mdash; in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
        tag:'In Person &middot; Singapore',date:'Tue 23 Feb 2027 &nbsp;&middot;&nbsp; 7&ndash;9PM &middot; In Person',
        title:'Introduction to TRE&trade;',
-       desc:'A 2-hour in-person workshop for the general public in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. At Untangled Minds, Geylang. S$88 (S$66 with code UM).',
+       desc:'A 2-hour in-person workshop for the general public in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. At Untangled Minds, Geylang. S$88 (S$66 with a discount code).',
        venue:'Untangled Minds, Singapore',url:'https://calendly.com/bhdasia/registration-intro-to-tre-sg',cta:'Register'}},
     {id:'intro-internal-alchemy-singapore-2027-feb',page:'event-intro-internal-alchemy-singapore-2027',start:'2027-02-25T19:00:00+08:00',end:'2027-02-25T21:00:00+08:00',soldOut:false,
      cdTitle:'Introduction to Internal Alchemy &middot; In Person &middot; Singapore',
@@ -592,16 +592,16 @@ window.BHD_CALM = true;
      card:{img:'event-intro-internal-alchemy-singapore-2027.webp?v=20261205a',alt:'Introduction to Internal Alchemy — in person in Singapore, 2027, with Simba Stenqvist and Isabelle Claus Teixeira',
        tag:'In Person &middot; Singapore',date:'Thu 25 Feb 2027 &nbsp;&middot;&nbsp; 7&ndash;9PM &middot; In Person',
        title:'Introduction to Internal Alchemy',
-       desc:'An evening introduction to Internal Alchemy in Singapore, led by its creator Simba Stenqvist with Isabelle Claus Teixeira. At Untangled Minds, Geylang. S$88 (S$66 with code UM).',
+       desc:'An evening introduction to Internal Alchemy in Singapore, led by its creator Simba Stenqvist with Isabelle Claus Teixeira. At Untangled Minds, Geylang. S$88 (S$66 with a discount code).',
        venue:'Untangled Minds, Singapore',url:'https://calendly.com/bhdasia/registration-intro-to-tre-sg',cta:'Register'}},
     {id:'shaking-to-shaping-singapore-2027-feb',page:'event-shaking-to-shaping-singapore',start:'2027-02-24T19:00:00+08:00',end:'2027-02-24T22:00:00+08:00',soldOut:false,
      cdTitle:'Shaking to Shaping &middot; TRE&trade; for Coaches &middot; Singapore',
-     cdMeta:'Wednesday, 24 February 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; S$149 (S$99 with code ICF or BL)',
+     cdMeta:'Wednesday, 24 February 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; S$149 (S$99 with a discount code)',
      link:'event-shaking-to-shaping-singapore#register',linkText:'Register Now',
      card:{img:'event-shaking-to-shaping-singapore.webp?v=20261205s',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
        tag:'In Person &middot; 3 ICF CCEs',date:'24 Feb, 30 Jun &amp; 2 Nov 2027 &nbsp;&middot;&nbsp; 7&ndash;10PM &middot; In Person',
        title:'Shaking to Shaping &mdash; TRE&trade; for Coaches',
-       desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. Choose one of three dates. S$149 (S$99 with code ICF or BL).',
+       desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. Choose one of three dates. S$149 (S$99 with a discount code).',
        venue:'Singapore',url:'event-shaking-to-shaping-singapore#register',cta:'Register'}},
     {id:'cert-2027',page:'event-certification-2027',start:'2027-04-24T09:00:00+08:00',soldOut:false,
      cdTitle:'Become a Certified TRE&trade; Provider &middot; 2027 Cohort &middot; Singapore',
@@ -668,21 +668,21 @@ window.BHD_CALM = true;
        venue:'Online',url:'event-tre-module1-online-scotland',cta:'Details'}},
     {id:'shaking-to-shaping-singapore-2027-jun',page:'event-shaking-to-shaping-singapore',start:'2027-06-30T19:00:00+08:00',end:'2027-06-30T22:00:00+08:00',soldOut:false,
      cdTitle:'Shaking to Shaping &middot; TRE&trade; for Coaches &middot; Singapore',
-     cdMeta:'Wednesday, 30 June 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; S$149 (S$99 with code ICF or BL)',
+     cdMeta:'Wednesday, 30 June 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; S$149 (S$99 with a discount code)',
      link:'event-shaking-to-shaping-singapore#register',linkText:'Register Now',
      card:{img:'event-shaking-to-shaping-singapore.webp?v=20261205s',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
        tag:'In Person &middot; 3 ICF CCEs',date:'30 Jun &amp; 2 Nov 2027 &nbsp;&middot;&nbsp; 7&ndash;10PM &middot; In Person',
        title:'Shaking to Shaping &mdash; TRE&trade; for Coaches',
-       desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. Choose 30 June or 2 November 2027. S$149 (S$99 with code ICF or BL).',
+       desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. Choose 30 June or 2 November 2027. S$149 (S$99 with a discount code).',
        venue:'Singapore',url:'event-shaking-to-shaping-singapore#register',cta:'Register'}},
     {id:'shaking-to-shaping-singapore-2027-nov',page:'event-shaking-to-shaping-singapore',start:'2027-11-02T19:00:00+08:00',end:'2027-11-02T22:00:00+08:00',soldOut:false,
      cdTitle:'Shaking to Shaping &middot; TRE&trade; for Coaches &middot; Singapore',
-     cdMeta:'Tuesday, 2 November 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; S$149 (S$99 with code ICF or BL)',
+     cdMeta:'Tuesday, 2 November 2027 &middot; 7&ndash;10PM SGT &middot; In Person &middot; S$149 (S$99 with a discount code)',
      link:'event-shaking-to-shaping-singapore#register',linkText:'Register Now',
      card:{img:'event-shaking-to-shaping-singapore.webp?v=20261205s',alt:'Shaking to Shaping &mdash; TRE&trade; for Coaches, in person in Singapore, 2027, with Isabelle Claus Teixeira and Simba Stenqvist',
        tag:'In Person &middot; 3 ICF CCEs',date:'2 November 2027 &nbsp;&middot;&nbsp; 7&ndash;10PM &middot; In Person',
        title:'Shaking to Shaping &mdash; TRE&trade; for Coaches',
-       desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. S$149 (S$99 with code ICF or BL).',
+       desc:'An ICF-accredited 3-hour TRE&trade; workshop for coaches in Singapore, with Isabelle Claus Teixeira and Simba Stenqvist. 3 ICF CCEs. S$149 (S$99 with a discount code).',
        venue:'Singapore',url:'event-shaking-to-shaping-singapore#register',cta:'Register'}}
   ];
   window.BHD_EVENTS=EVENTS;
