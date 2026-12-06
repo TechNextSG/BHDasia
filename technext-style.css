@@ -177,23 +177,23 @@ html.intro-on::after{content:"";position:fixed;inset:0;z-index:2147482000;backgr
 #bhd-intro .bi-tag span{display:inline-block;opacity:0;transform:translateY(8px);filter:blur(4px)}
 #bhd-intro .bi-bar{position:absolute;left:50%;bottom:12%;width:140px;height:2px;margin-left:-70px;border-radius:2px;background:rgba(20,36,74,.08);overflow:hidden}
 #bhd-intro .bi-bar::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#F2C46D,#B9822A);transform:scaleX(0);transform-origin:left}
-/* play */
-#bhd-intro.bi-go .bi-glow{animation:bi-glow 1.6s cubic-bezier(.2,.8,.2,1) forwards}
-#bhd-intro.bi-go .bi-m{animation:bi-in 1.25s cubic-bezier(.6,0,.2,1) var(--d) forwards}
-#bhd-intro.bi-go .bi-rip{animation:bi-rip 2.1s cubic-bezier(.2,.8,.2,1) .55s infinite}
-#bhd-intro.bi-go .bi-rip:nth-child(2){animation-delay:1.25s}
-#bhd-intro.bi-go .bi-rip:nth-child(3){animation-delay:1.95s}
-#bhd-intro.bi-go .bi-c1{animation:bi-draw 1.2s cubic-bezier(.65,0,.35,1) .35s forwards}
-#bhd-intro.bi-go .bi-c2{animation:bi-fade .6s ease .6s forwards,bi-spin 9s linear .6s infinite}
-#bhd-intro.bi-go .bi-dot{animation:bi-fade .3s ease 1.3s forwards,bi-orbit 2.2s cubic-bezier(.45,0,.55,1) 1.3s infinite}
-#bhd-intro.bi-go .bi-mask{animation:bi-mask .8s cubic-bezier(.2,.8,.2,1) .75s forwards}
-#bhd-intro.bi-go .bi-logo{animation:bi-logo 1.1s cubic-bezier(.34,1.56,.64,1) .75s forwards}
-#bhd-intro.bi-go .bi-l{animation:bi-up .7s cubic-bezier(.2,.8,.2,1) calc(1.15s + var(--k) * 55ms) forwards}
-#bhd-intro.bi-go .bi-tag span{animation:bi-tag .6s ease calc(1.55s + var(--k) * 60ms) forwards}
-#bhd-intro.bi-go .bi-bar::after{animation:bi-bar 2.3s cubic-bezier(.4,0,.2,1) .2s forwards}
+/* play (6 Dec 2026 speed pass: same choreography at ~0.38x the timings, ~1 s instead of ~2.65 s) */
+#bhd-intro.bi-go .bi-glow{animation:bi-glow .6s cubic-bezier(.2,.8,.2,1) forwards}
+#bhd-intro.bi-go .bi-m{animation:bi-in .5s cubic-bezier(.6,0,.2,1) var(--d) forwards}
+#bhd-intro.bi-go .bi-rip{animation:bi-rip .8s cubic-bezier(.2,.8,.2,1) .2s infinite}
+#bhd-intro.bi-go .bi-rip:nth-child(2){animation-delay:.48s}
+#bhd-intro.bi-go .bi-rip:nth-child(3){animation-delay:.74s}
+#bhd-intro.bi-go .bi-c1{animation:bi-draw .45s cubic-bezier(.65,0,.35,1) .13s forwards}
+#bhd-intro.bi-go .bi-c2{animation:bi-fade .25s ease .23s forwards,bi-spin 9s linear .23s infinite}
+#bhd-intro.bi-go .bi-dot{animation:bi-fade .12s ease .5s forwards,bi-orbit .85s cubic-bezier(.45,0,.55,1) .5s infinite}
+#bhd-intro.bi-go .bi-mask{animation:bi-mask .3s cubic-bezier(.2,.8,.2,1) .28s forwards}
+#bhd-intro.bi-go .bi-logo{animation:bi-logo .42s cubic-bezier(.34,1.56,.64,1) .28s forwards}
+#bhd-intro.bi-go .bi-l{animation:bi-up .28s cubic-bezier(.2,.8,.2,1) calc(.44s + var(--k) * 22ms) forwards}
+#bhd-intro.bi-go .bi-tag span{animation:bi-tag .24s ease calc(.6s + var(--k) * 24ms) forwards}
+#bhd-intro.bi-go .bi-bar::after{animation:bi-bar .85s cubic-bezier(.4,0,.2,1) .08s forwards}
 /* exit: the iris closes onto the page while the stage lifts away */
-#bhd-intro.bi-out{clip-path:circle(0% at 50% 46%);transition:clip-path .95s cubic-bezier(.7,0,.2,1)}
-#bhd-intro.bi-out .bi-stage,#bhd-intro.bi-out .bi-word,#bhd-intro.bi-out .bi-tag{transform:scale(.92);opacity:0;transition:transform .7s cubic-bezier(.7,0,.2,1),opacity .5s ease}
+#bhd-intro.bi-out{clip-path:circle(0% at 50% 46%);transition:clip-path .5s cubic-bezier(.7,0,.2,1)}
+#bhd-intro.bi-out .bi-stage,#bhd-intro.bi-out .bi-word,#bhd-intro.bi-out .bi-tag{transform:scale(.92);opacity:0;transition:transform .38s cubic-bezier(.7,0,.2,1),opacity .28s ease}
 @keyframes bi-glow{to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
 @keyframes bi-in{0%{opacity:0;transform:translate(var(--x),var(--y)) scale(.6)}35%{opacity:.9}100%{opacity:0;transform:translate(0,0) scale(1.2)}}
 @keyframes bi-rip{0%{opacity:.8;transform:scale(.45)}100%{opacity:0;transform:scale(1.9)}}

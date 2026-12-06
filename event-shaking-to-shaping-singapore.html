@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
-<script>try{if(!sessionStorage.getItem("bhdIntro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){var d=document.documentElement;d.classList.add("intro-on");setTimeout(function(){d.classList.remove("intro-on")},5000)}}catch(e){}</script>
+<script>try{if(!sessionStorage.getItem("bhdIntro")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){var d=document.documentElement;d.classList.add("intro-on");window.__bhdIntroT=setTimeout(function(){d.classList.remove("intro-on")},2000)}}catch(e){}</script>
 
 <meta charset="UTF-8"/>
 <!-- Google Tag Manager -->
@@ -70,10 +70,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .reg-health strong{display:block;color:var(--text);margin-bottom:4px}
 .reg-health ul{margin:4px 0 0;padding-left:18px}
 .evt-reg-form select{width:100%}
+/* 6 Dec 2026 speed pass: the hero badges wrap onto one more row once Inter arrives (phone CLS 0.17), so each width band
+   reserves the final Inter height. Re-measure these if the badges' text changes. */
+@media (max-width:391.98px){body.evt2 .evt-hero-top{min-height:163px}}
+@media (min-width:392px) and (max-width:426.98px){body.evt2 .evt-hero-top{min-height:129px}}
+@media (min-width:427px) and (max-width:604.98px){body.evt2 .evt-hero-top{min-height:95px}}
+@media (min-width:605px) and (max-width:1036.98px){body.evt2 .evt-hero-top{min-height:61px}}
 </style>
 <link rel="preload" href="/fonts/tn/inter-latin.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="/fonts/tn/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="stylesheet" href="/technext-style.css?v=36"/>
+<link rel="stylesheet" href="/technext-style.css?v=37"/>
 </head>
 <body class="page et_fixed_nav et_divi_theme evt2">
 <!-- Google Tag Manager (noscript) -->
@@ -326,7 +332,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div></div>
 </footer>
 </div>
-<script src="shared.js?v=43"></script>
+<script src="shared.js?v=45"></script>
 <script src="gdpr-consent.js?v=4"></script>
 <script>
 (function(){

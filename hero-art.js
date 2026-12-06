@@ -3,7 +3,8 @@
    fine gold hairlines drifting across the hero like breath (same drawing method as hummingbeing.com hb-tn.js, 8 s breath
    cycle), softly cleared right behind Isabelle so they flow around her, never behind her. Each slide varies the flow:
      0 rising diagonally (as on HummingBeing)   1 low and calm, deeper breath   2 steeper, climbing   3 two bands crossing
-   DPR <= 2, paused off-screen / hidden tab, pointer depth, one still frame for reduced motion. */
+   DPR <= 1.5 (6 Dec 2026 speed pass), paused off-screen / hidden tab (canvas loop AND the hero's CSS loops, via
+   .hv-paused), pointer depth, one still frame for reduced motion. */
 (function () {
   var hero = document.querySelector('.tn-hero-isa'); if (!hero) return;
   var cv = document.createElement('canvas'); cv.className = 'tn-hero-canvas'; cv.setAttribute('aria-hidden', 'true');
@@ -25,7 +26,7 @@
   function ease(x) { x = Math.min(Math.max(x, 0), 1); return 1 - Math.pow(1 - x, 3); }
 
   function size() {
-    var r = hero.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var r = hero.getBoundingClientRect(); dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     W = r.width; H = r.height; cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
     cv.style.width = W + 'px'; cv.style.height = H + 'px'; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     small = W < 700;
@@ -128,8 +129,23 @@
   /* Isabelle's photo can finish loading after this runs: re-measure once it has */
   var im = hero.querySelector('.tn-art-isa'); if (im && !im.complete) im.addEventListener('load', function () { size(); if (reduce) frame(t0); });
   var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { size(); if (reduce) frame(t0); }, 150); });
-  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { es[0].isIntersecting ? start() : stop(); }).observe(hero);
-  document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+  /* off screen or hidden tab: stop the canvas loop and pause the hero's infinite CSS animations (.hv-paused) */
+  var onscreen = true;
+  function sync() { var on = onscreen && !document.hidden; hero.classList.toggle('hv-paused', !on); on ? start() : stop(); }
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { onscreen = es[0].isIntersecting; sync(); }).observe(hero);
+  document.addEventListener('visibilitychange', sync);
+  /* Chrome keeps a loop on the main thread when it started while that element's entrance animation was still running;
+     a short (80 ms) pause once the entrance has finished lets it move to the compositor (no visible change: the loops are
+     still in their start delay or easing in) */
+  var kt = 0;
+  hero.addEventListener('animationend', function () {
+    clearTimeout(kt);
+    kt = setTimeout(function () {
+      if (!onscreen || document.hidden) return;
+      hero.classList.add('hv-paused');
+      setTimeout(sync, 80);
+    }, 400);
+  });
   if (fine && !reduce) hero.addEventListener('pointermove', function (e) {
     var r = hero.getBoundingClientRect(); mx = ((e.clientX - r.left) / r.width - .5) * -18; my = ((e.clientY - r.top) / r.height - .5) * -12;
   });

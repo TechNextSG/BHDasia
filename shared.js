@@ -2,19 +2,20 @@ window.__bhd960=["card-art-of-conscious-rest.webp", "card-body-in-the-room.webp"
 /* calm mode (owner 8 Nov 2026: smoother, no glow/tilt/spotlight/auto-advance; only the home hero animates) */
 window.BHD_CALM = true;
 
-/* welcome intro v2 (owner 8 Nov 2026: highly animated). ~2.6 s, once per visit, click/key skips,
+/* welcome intro v2 (owner 8 Nov 2026: highly animated). ~1 s since the 6 Dec 2026 speed pass (was ~2.6 s), once per visit, click/key skips,
    reduced motion never sees it (head snippet decides). Gold motes stream in, ripples pulse, a hairline ring draws,
    the BHD mark rises through a mask, "BHD Asia" lifts letter by letter, the tagline follows, then an iris closes
    onto the page while the hero plays. */
 (function () {
   var d = document.documentElement; if (!d.classList.contains('intro-on')) return;
+  clearTimeout(window.__bhdIntroT);   /* the head snippet's 2 s safety net: from here the intro itself ends intro-on */
   try { sessionStorage.setItem('bhdIntro', '1'); } catch (e) {}
   var o = document.createElement('div'); o.id = 'bhd-intro'; o.setAttribute('aria-hidden', 'true');
   var motes = '', N = window.innerWidth < 600 ? 18 : 30;
   for (var i = 0; i < N; i++) {
     var a = Math.random() * 6.283, r = 46 + Math.random() * 30;
     motes += '<i class="bi-m" style="--x:' + (Math.cos(a) * r).toFixed(1) + 'vmax;--y:' + (Math.sin(a) * r).toFixed(1) + 'vmax;--d:' +
-      (Math.random() * .5).toFixed(2) + 's;--s:' + (Math.random() * 3 + 2).toFixed(1) + 'px"></i>';
+      (Math.random() * .2).toFixed(2) + 's;--s:' + (Math.random() * 3 + 2).toFixed(1) + 'px"></i>';
   }
   var word = function (t, cls, start) {
     return t.split('').map(function (c, k) { return '<span class="' + cls + '" style="--k:' + (start + k) + '">' + (c === ' ' ? '&nbsp;' : c) + '</span>'; }).join('');
@@ -33,9 +34,9 @@ window.BHD_CALM = true;
   var done = false;
   function out() {
     if (done) return; done = true; o.classList.add('bi-out'); d.classList.remove('intro-on');
-    setTimeout(function () { o.remove(); }, 1000);
+    setTimeout(function () { o.remove(); }, 600);
   }
-  setTimeout(out, 2650);
+  setTimeout(out, 1000);
   o.addEventListener('click', out); document.addEventListener('keydown', out, { once: true });
 })();
 /* clean URLs: someone who lands on /about.html sees /about (index.html -> /) */
