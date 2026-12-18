@@ -533,12 +533,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       h: [['Coaching that changes', 0], ['how leaders lead.', 1]],
       sub: 'One-on-one executive coaching with a certified leadership coach since 2012: 1,800+ coaching hours across 9 countries.',
       pri: ['Find your coach', '#book'], sec: ['See coaching packages', 'services#packages'],
-      img: ['/isa-hero-b.webp?v=4', '/isa-hero-b-640.webp?v=4', 694, 1100], chips: [[TICK, '1,800+ coaching hours'], [TICK, 'Certified leadership coach since 2012']] },
-    { badge: 'Global TRE&trade; Provider Certification &middot; Singapore 2027',
-      h: [['Become a Certified', 0], ['TRE&trade; Provider.', 1]],
-      sub: 'Train with Isabelle, a Global TRE&trade; Certifying Trainer. The 2027 Singapore cohort runs in three modules, April to October.',
-      pri: ['Ask about the 2027 cohort', '#book'], sec: ['See the programme', 'event-certification-2027'],
-      img: ['/isa-hero-c.webp?v=4', '/isa-hero-c-640.webp?v=4', 900, 900], chips: [[STAR, 'Global TRE&trade; Certifying Trainer'], [TICK, 'Singapore cohort &middot; 2027']] }
+      img: ['/isa-hero-b.webp?v=4', '/isa-hero-b-640.webp?v=4', 694, 1100], chips: [[TICK, '1,800+ coaching hours'], [TICK, 'Certified leadership coach since 2012']] }
   ];
   var last = -1, i;
   try { last = parseInt(localStorage.getItem('bhdHeroV'), 10); } catch (e) {}
@@ -700,7 +695,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="home-events-grid">
 
-      <div class="home-evt-card">
+      <div class="home-evt-card" data-temp-off="cert2027-18dec2026" style="display:none">
         <div class="hec-img">
           <img src="event-module2.webp?v=4" srcset="event-module2-960.webp?v=4 960w, event-module2.webp?v=4 1920w" sizes="(max-width:700px) 100vw, (max-width:1100px) 50vw, 33vw" alt="TRE&trade; Provider Certification &mdash; Module 2, 26&ndash;27 September 2026, Singapore" width="1920" height="1080" loading="lazy"/>
         </div>
@@ -875,7 +870,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div></div>
 </footer>
 </div>
-<script src="shared.js?v=45"></script>
+<script src="shared.js?v=46"></script>
 <script src="gdpr-consent.js?v=4"></script>
 <script src="/hero-art.js?v=12" defer></script>
 <script>(function(){var h=document.getElementById("main-header");if(!h)return;h.classList.remove("hdr-solid");h.classList.add("hdr-onlight");})();</script>
